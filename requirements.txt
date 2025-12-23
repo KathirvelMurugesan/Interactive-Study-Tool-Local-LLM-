@@ -1,0 +1,9 @@
+streamlit
+PyPDF2
+langchain
+openai
+gtts
+SpeechRecognition
+pydub
+PyMuPDF
+youtube-transcript-api
